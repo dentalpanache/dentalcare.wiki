@@ -1,0 +1,1 @@
+Looking for a painless experience of extracting a tooth because you have already suffered the pain? Dental Panache will do the magic. Ever wondered why [toothache](https://dentalpanache.com/home-remedies-for-tooth-ache) becomes major and should be reported to a dentist immediately? Know the causes of toothache and home remedies for it.
