@@ -1,0 +1,3 @@
+![Root Canal Treatment and What Comes With It](https://ik.imagekit.io/byld/DP/DP-BLOG-BANNER-Root-Canal-Treatment-and-What-Comes-With-It_m_fK7bQgr.jpg?ik-sdk-version=javascript-1.4.3&updatedAt=1659891789393)
+
+Get the best [root canal treatment](https://dentalpanache.com/root-canal-treatment-and-what-comes-with-it) in Gurgaon from the best dental surgeons in town. The pre and post-treatment process is what everyone needs.
